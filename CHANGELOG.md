@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 Each new release typically also includes the latest modulesync defaults.
 These should not affect the functionality of the module.
 
+## [v12.0.1](https://github.com/saz/puppet-memcached/tree/v12.0.1) (2026-12-11)
+
+[Full Changelog](https://github.com/saz/puppet-memcached/compare/v12.0.0...v12.0.1)
+
+I failed to properly release v12.0.0 :-(
+
 ## [v12.0.0](https://github.com/saz/puppet-memcached/tree/v12.0.0) (2026-12-11)
 
 [Full Changelog](https://github.com/saz/puppet-memcached/compare/v11.0.0...v12.0.0)

@@ -4,6 +4,22 @@ All notable changes to this project will be documented in this file.
 Each new release typically also includes the latest modulesync defaults.
 These should not affect the functionality of the module.
 
+## [v11.0.1](https://github.com/saz/puppet-memcached/tree/v11.0.1) (2026-12-11)
+
+[Full Changelog](https://github.com/saz/puppet-memcached/compare/v11.0.0...v11.0.1)
+
+**Fixed bugs:**
+
+- Fix removed Systemd::ServiceLimits type on instance limits param [\#198](https://github.com/saz/puppet-memcached/pull/198) ([jst-cyr](https://github.com/jst-cyr))
+
+**Closed issues:**
+
+- Unit tests fail on latest puppet/systemd: `Systemd::ServiceLimits` type removed upstream [\#196](https://github.com/saz/puppet-memcached/issues/196)
+
+**Merged pull requests:**
+
+- Update to module template files [\#199](https://github.com/saz/puppet-memcached/pull/199) ([saz](https://github.com/saz))
+
 ## [v11.0.0](https://github.com/saz/puppet-memcached/tree/v11.0.0) (2025-10-21)
 
 [Full Changelog](https://github.com/saz/puppet-memcached/compare/v10.0.1...v11.0.0)

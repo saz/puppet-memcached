@@ -527,6 +527,3 @@ Returns: `Integer`
 ##### `arg`
 
 Data type: `Any`
-
-
-

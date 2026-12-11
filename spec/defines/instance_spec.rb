@@ -33,8 +33,8 @@ describe 'memcached::instance', type: :define do
           let :params do
             {
               limits: {
-                LimitNOFILE: 8192
-              }
+                LimitNOFILE: 8192,
+              },
             }
           end
 
@@ -50,7 +50,7 @@ describe 'memcached::instance', type: :define do
 
           let :params do
             {
-              override_content: "[Service]\nEnvironment='LISTEN=-l 0.0.0.0'"
+              override_content: "[Service]\nEnvironment='LISTEN=-l 0.0.0.0'",
             }
           end
 

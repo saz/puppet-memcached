@@ -1,6 +1,6 @@
 {
   "name": "saz-memcached",
-  "version": "10.0.1",
+  "version": "11.0.0",
   "author": "saz",
   "summary": "Manage memcached via Puppet",
   "license": "Apache-2.0",
@@ -10,8 +10,8 @@
   "description": "Manage memcached via Puppet",
   "requirements": [
     {
-      "name": "puppet",
-      "version_requirement": ">= 7.0.0 < 9.0.0"
+      "name": "openvox",
+      "version_requirement": ">= 8.19.0 < 9.0.0"
     }
   ],
   "dependencies": [

@@ -29,7 +29,7 @@ describe 'memcached' do
             is_expected.to contain_service('memcached').with(
               ensure: 'running',
               enable: 'true',
-              flags: '-l 127.0.0.1 -u _memcached -P /var/run/memcached.pid'
+              flags: '-l 127.0.0.1 -u _memcached -P /var/run/memcached.pid',
             )
           }
         end
@@ -50,7 +50,7 @@ describe 'memcached' do
           is_expected.to contain_service('memcached').with(
             ensure: 'running',
             enable: 'true',
-            flags: '-l 0.0.0.0 -u _memcached -P /var/run/memcached.pid'
+            flags: '-l 0.0.0.0 -u _memcached -P /var/run/memcached.pid',
           )
         }
       end
@@ -74,7 +74,7 @@ describe 'memcached' do
           let :params do
             {
               'manage_firewall' => true,
-              'udp_port'        => 11_211
+              'udp_port'        => 11_211,
             }
           end
 
@@ -100,7 +100,7 @@ describe 'memcached' do
             'tls_cert_chain'  => '/path/to/cert',
             'tls_key'         => '/path/to/key',
             'tls_ca_cert'     => '/path/to/cacert',
-            'tls_verify_mode' => 0
+            'tls_verify_mode' => 0,
           }
         end
 
